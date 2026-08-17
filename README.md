@@ -35,7 +35,7 @@ c'est ce que les textes promettent eux-mêmes.
 
 `support/index.html` propose deux chemins vers la même boîte :
 
-1. **Un lien `mailto:`** vers `hervouetguillaume44so@gmail.com`. Il marche tout
+1. **Un lien `mailto:`** vers `guillaumehervouetso44@gmail.com`. Il marche tout
    de suite, sans aucun réglage et sans aucun tiers.
 2. **Un formulaire**, pour ceux qui n'ont pas d'application de courrier
    configurée.
@@ -69,7 +69,7 @@ ne rapporte.
 
 ### Une seule adresse, partout
 
-Les trois pages donnent **hervouetguillaume44so@gmail.com** — unifié le 16 août
+Les trois pages donnent **guillaumehervouetso44@gmail.com** — unifié le 16 août
 2026 sur décision de Guillaume. `privacy/` et `terms/` portaient
 `guillaume@hostcarefrance.fr` ; les deux dates en tête ont été avancées, parce
 qu'une adresse de contact est une clause, pas une décoration.
@@ -78,7 +78,7 @@ qu'une adresse de contact est une clause, pas une décoration.
 > pages publiques sera moissonnée par les robots à spam — c'est le prix d'une
 > page statique, et l'étape 3 ci-dessus ne retire l'adresse que du formulaire,
 > pas des liens `mailto:`. Le jour où la boîte devient inutilisable, la sortie
-> est un alias (`hervouetguillaume44so+storytrace@gmail.com`, qui arrive dans la
+> est un alias (`guillaumehervouetso44+storytrace@gmail.com`, qui arrive dans la
 > même boîte et se filtre) ou une adresse sur un domaine à soi.
 
 ## Attention
