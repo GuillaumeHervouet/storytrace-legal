@@ -32,7 +32,7 @@ footer a{margin-right:1.25rem}
 <header>
   <span class="brand">Storytrace</span>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 17 August 2026</p>
+  <p class="updated">Last updated: 20 August 2026</p>
 </header>
 
 <p class="lede">Storytrace is made by Guillaume Hervouet. This policy explains exactly what leaves your phone. It is short because very little does.</p>
@@ -45,23 +45,30 @@ footer a{margin-right:1.25rem}
 <p>Two third-party services receive limited, anonymous information.</p>
 
 <h3>1. Product analytics (PostHog, servers in the United States)</h3>
-<p>We record fourteen events, and only these:</p>
+<p>We record seventeen events, and only these:</p>
 <ul>
-  <li>app opened</li>
-  <li>onboarding finished, or skipped</li>
-  <li>a case opened</li>
-  <li>a chapter started, or completed</li>
-  <li>a case completed</li>
-  <li>a quiz answered</li>
-  <li>a vote cast</li>
-  <li>a final answer viewed</li>
-  <li>a share tapped</li>
-  <li>a daily streak day</li>
-  <li>a daily goal reached</li>
-  <li>a search performed</li>
+  <li>the app was opened</li>
+  <li>onboarding started</li>
+  <li>an onboarding step was viewed</li>
+  <li>onboarding finished, with the fields you picked</li>
+  <li>a case was opened, and which screen you opened it from</li>
+  <li>a case was completed, with how many answers were right</li>
+  <li>a share was tapped</li>
+  <li>a streak day was reached</li>
+  <li>a daily goal was reached</li>
+  <li>a search was performed</li>
+  <li>a cold-case round was completed, with the score</li>
+  <li>the day&rsquo;s hearts ran out, and on which screen</li>
+  <li>the purchase screen was viewed</li>
+  <li>the purchase screen was dismissed</li>
+  <li>a purchase was started</li>
+  <li>a purchase was completed</li>
+  <li>a purchase failed, with the reason it failed</li>
 </ul>
 <p>Each event carries an anonymous case identifier (for example <strong>s079</strong>), a chapter number, and counters. Automatic tap-capture is switched off, and there is no session recording of any kind.</p>
-<p>For searches, we send only the <strong>length</strong> of what you typed and the number of results — never the words themselves.</p>
+<p>The five purchase events also carry the name of the plan &mdash; monthly, yearly, or lifetime. They never carry anything about your payment: we do not receive your card, and we do not receive the amount.</p>
+<p>For searches, we send only the <strong>length</strong> of what you typed and the number of results &mdash; never the words themselves.</p>
+<p>PostHog derives an approximate location &mdash; country and region &mdash; from the IP address your connection presents. The app itself never asks your device for a location, and we never receive a precise one.</p>
 <p>The app itself never collects your name, your email, your phone number, your contacts, your location, or any advertising identifier. The one place we can receive an email address is the support form, and only because you typed it there — see <a href="#support">Support messages</a> below.</p>
 
 <h3>2. Crash reports (Sentry, servers in the United States)</h3>
